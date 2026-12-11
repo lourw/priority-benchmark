@@ -1,0 +1,27 @@
+{
+  "name": "plugin-terminal",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:12"
+  ],
+  "implicitDependencies": [
+    "plugin-search",
+    "plugin-contract",
+    "plugin-browser",
+    "host-machine",
+    "platform-design-system"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs plugin-terminal:typecheck 26"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs plugin-terminal:lint 5"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs plugin-terminal:test 10"
+    }
+  }
+}

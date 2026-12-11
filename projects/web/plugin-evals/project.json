@@ -1,0 +1,30 @@
+{
+  "name": "plugin-evals",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:13"
+  ],
+  "implicitDependencies": [
+    "plugin-slack",
+    "plugin-contract",
+    "api-protocol",
+    "types",
+    "platform-design-system",
+    "runtime",
+    "plugin-inbox",
+    "events"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs plugin-evals:typecheck 11"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs plugin-evals:lint 4"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs plugin-evals:test 7"
+    }
+  }
+}

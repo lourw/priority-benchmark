@@ -1,0 +1,31 @@
+{
+  "name": "host-downloads",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:7"
+  ],
+  "implicitDependencies": [
+    "host-processes",
+    "plugin-contract",
+    "api-protocol",
+    "auth",
+    "store",
+    "runtime",
+    "errors",
+    "api-contract",
+    "session"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs host-downloads:typecheck 21"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs host-downloads:lint 11"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs host-downloads:test 11"
+    }
+  }
+}

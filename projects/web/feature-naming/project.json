@@ -1,0 +1,26 @@
+{
+  "name": "feature-naming",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:16"
+  ],
+  "implicitDependencies": [
+    "feature-dreaming",
+    "api-protocol",
+    "host-channel",
+    "config"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs feature-naming:typecheck 23"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs feature-naming:lint 7"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs feature-naming:test 12"
+    }
+  }
+}

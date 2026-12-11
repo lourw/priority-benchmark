@@ -1,0 +1,31 @@
+{
+  "name": "ui-dock",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:9"
+  ],
+  "implicitDependencies": [
+    "platform-layout",
+    "plugin-contract",
+    "api-protocol",
+    "host-channel",
+    "platform-design-system",
+    "platform-icons",
+    "host-socket",
+    "errors",
+    "ids"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs ui-dock:typecheck 15"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs ui-dock:lint 11"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs ui-dock:test 7"
+    }
+  }
+}

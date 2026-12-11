@@ -1,0 +1,31 @@
+{
+  "name": "plugin-github",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:12"
+  ],
+  "implicitDependencies": [
+    "plugin-browser",
+    "plugin-contract",
+    "platform-design-system",
+    "runtime",
+    "platform-theme",
+    "ui-dialogs",
+    "clock",
+    "network",
+    "ui-tree"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs plugin-github:typecheck 20"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs plugin-github:lint 6"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs plugin-github:test 11"
+    }
+  }
+}

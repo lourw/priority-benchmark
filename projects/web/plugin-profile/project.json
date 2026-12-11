@@ -1,0 +1,26 @@
+{
+  "name": "plugin-profile",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:13"
+  ],
+  "implicitDependencies": [
+    "plugin-mcp",
+    "api-protocol",
+    "ui-dialogs",
+    "session"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs plugin-profile:typecheck 24"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs plugin-profile:lint 11"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs plugin-profile:test 6"
+    }
+  }
+}

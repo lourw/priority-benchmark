@@ -1,0 +1,34 @@
+{
+  "name": "pkg-19",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:build",
+    "chain:19"
+  ],
+  "implicitDependencies": [
+    "pkg-18"
+  ],
+  "targets": {
+    "build": {
+      "command": "node tools/scripts/task.mjs pkg-19:build 21",
+      "dependsOn": [
+        {
+          "projects": [
+            "pkg-18"
+          ],
+          "target": "build"
+        }
+      ]
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs pkg-19:lint 5"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs pkg-19:test 9",
+      "dependsOn": [
+        "build"
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "plugin-projects",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:13"
+  ],
+  "implicitDependencies": [
+    "plugin-mcp",
+    "plugin-contract",
+    "api-protocol",
+    "types",
+    "host-channel",
+    "platform-design-system"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs plugin-projects:typecheck 23"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs plugin-projects:lint 5"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs plugin-projects:test 6"
+    }
+  }
+}

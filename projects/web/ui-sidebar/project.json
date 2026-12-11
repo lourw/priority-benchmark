@@ -1,0 +1,28 @@
+{
+  "name": "ui-sidebar",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:9"
+  ],
+  "implicitDependencies": [
+    "platform-keybindings",
+    "plugin-contract",
+    "api-protocol",
+    "types",
+    "host-isolate",
+    "query"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs ui-sidebar:typecheck 4"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs ui-sidebar:lint 11"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs ui-sidebar:test 12"
+    }
+  }
+}

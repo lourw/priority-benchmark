@@ -1,0 +1,34 @@
+{
+  "name": "feature-billing",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:14"
+  ],
+  "implicitDependencies": [
+    "plugin-profile",
+    "plugin-contract",
+    "api-protocol",
+    "types",
+    "host-install",
+    "plugin-browser",
+    "rpc",
+    "host-evals",
+    "plugin-notebook",
+    "platform-layout",
+    "host-downloads",
+    "host-socket"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs feature-billing:typecheck 11"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs feature-billing:lint 9"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs feature-billing:test 10"
+    }
+  }
+}

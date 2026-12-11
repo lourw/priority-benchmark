@@ -1,0 +1,34 @@
+{
+  "name": "pkg-11",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:build",
+    "chain:11"
+  ],
+  "implicitDependencies": [
+    "pkg-10"
+  ],
+  "targets": {
+    "build": {
+      "command": "node tools/scripts/task.mjs pkg-11:build 14",
+      "dependsOn": [
+        {
+          "projects": [
+            "pkg-10"
+          ],
+          "target": "build"
+        }
+      ]
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs pkg-11:lint 11"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs pkg-11:test 8",
+      "dependsOn": [
+        "build"
+      ]
+    }
+  }
+}

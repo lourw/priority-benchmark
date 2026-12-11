@@ -1,0 +1,26 @@
+{
+  "name": "api-protocol",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:4",
+    "hub"
+  ],
+  "implicitDependencies": [
+    "api-contract",
+    "log",
+    "config"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs api-protocol:typecheck 30"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs api-protocol:lint 6"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs api-protocol:test 8"
+    }
+  }
+}

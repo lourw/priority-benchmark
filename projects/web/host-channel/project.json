@@ -1,0 +1,30 @@
+{
+  "name": "host-channel",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:6",
+    "hub"
+  ],
+  "implicitDependencies": [
+    "store",
+    "plugin-contract",
+    "api-protocol",
+    "types",
+    "wire",
+    "errors",
+    "telemetry"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs host-channel:typecheck 28"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs host-channel:lint 12"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs host-channel:test 11"
+    }
+  }
+}

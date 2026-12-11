@@ -1,0 +1,26 @@
+{
+  "name": "ui-composer",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:10"
+  ],
+  "implicitDependencies": [
+    "ui-sidebar",
+    "types",
+    "host-doctor",
+    "host-isolate"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs ui-composer:typecheck 6"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs ui-composer:lint 7"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs ui-composer:test 6"
+    }
+  }
+}

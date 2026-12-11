@@ -1,0 +1,30 @@
+{
+  "name": "platform-render",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:8"
+  ],
+  "implicitDependencies": [
+    "host-doctor",
+    "plugin-contract",
+    "types",
+    "host-channel",
+    "runtime",
+    "host-evals",
+    "ids",
+    "auth"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs platform-render:typecheck 10"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs platform-render:lint 9"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs platform-render:test 12"
+    }
+  }
+}

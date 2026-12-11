@@ -1,0 +1,30 @@
+{
+  "name": "feature-automations",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:14"
+  ],
+  "implicitDependencies": [
+    "plugin-projects",
+    "plugin-contract",
+    "api-protocol",
+    "host-channel",
+    "runtime",
+    "host-processes",
+    "platform-dnd",
+    "host-objects"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs feature-automations:typecheck 10"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs feature-automations:lint 8"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs feature-automations:test 11"
+    }
+  }
+}

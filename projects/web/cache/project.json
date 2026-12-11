@@ -1,0 +1,26 @@
+{
+  "name": "cache",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:5"
+  ],
+  "implicitDependencies": [
+    "rpc",
+    "types",
+    "events",
+    "api-protocol"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs cache:typecheck 4"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs cache:lint 8"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs cache:test 15"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "host-processes",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:6"
+  ],
+  "implicitDependencies": [
+    "cache",
+    "plugin-contract",
+    "types",
+    "log"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs host-processes:typecheck 11"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs host-processes:lint 8"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs host-processes:test 12"
+    }
+  }
+}

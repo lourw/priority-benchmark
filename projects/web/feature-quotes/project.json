@@ -1,0 +1,29 @@
+{
+  "name": "feature-quotes",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:16"
+  ],
+  "implicitDependencies": [
+    "feature-workspaces",
+    "api-protocol",
+    "types",
+    "host-channel",
+    "plugin-previews",
+    "units",
+    "plugin-notebook"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs feature-quotes:typecheck 5"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs feature-quotes:lint 11"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs feature-quotes:test 15"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "host-doctor",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:7"
+  ],
+  "implicitDependencies": [
+    "host-server",
+    "plugin-contract",
+    "api-protocol",
+    "types",
+    "host-channel",
+    "auth",
+    "api-contract"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs host-doctor:typecheck 6"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs host-doctor:lint 5"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs host-doctor:test 10"
+    }
+  }
+}

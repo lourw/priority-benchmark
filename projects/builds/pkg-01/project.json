@@ -1,0 +1,36 @@
+{
+  "name": "pkg-01",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:build",
+    "chain:1"
+  ],
+  "implicitDependencies": [
+    "types",
+    "plugin-contract"
+  ],
+  "targets": {
+    "build": {
+      "command": "node tools/scripts/task.mjs pkg-01:build 19",
+      "dependsOn": [
+        {
+          "projects": [
+            "types",
+            "plugin-contract"
+          ],
+          "target": "typecheck"
+        }
+      ]
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs pkg-01:lint 9"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs pkg-01:test 7",
+      "dependsOn": [
+        "build"
+      ]
+    }
+  }
+}

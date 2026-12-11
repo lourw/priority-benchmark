@@ -1,0 +1,27 @@
+{
+  "name": "feature-import",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:16"
+  ],
+  "implicitDependencies": [
+    "feature-artifacts",
+    "api-protocol",
+    "cache",
+    "events",
+    "ui-sidebar"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs feature-import:typecheck 10"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs feature-import:lint 6"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs feature-import:test 13"
+    }
+  }
+}

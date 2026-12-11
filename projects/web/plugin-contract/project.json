@@ -1,0 +1,28 @@
+{
+  "name": "plugin-contract",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:3",
+    "hub"
+  ],
+  "implicitDependencies": [
+    "config",
+    "types",
+    "utils",
+    "errors",
+    "ids"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs plugin-contract:typecheck 23"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs plugin-contract:lint 9"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs plugin-contract:test 11"
+    }
+  }
+}

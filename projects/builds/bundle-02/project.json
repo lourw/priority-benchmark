@@ -1,0 +1,34 @@
+{
+  "name": "bundle-02",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:build",
+    "bundle"
+  ],
+  "implicitDependencies": [
+    "pkg-06"
+  ],
+  "targets": {
+    "build": {
+      "command": "node tools/scripts/task.mjs bundle-02:build 18",
+      "dependsOn": [
+        {
+          "projects": [
+            "pkg-06"
+          ],
+          "target": "build"
+        }
+      ]
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs bundle-02:lint 5"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs bundle-02:test 10",
+      "dependsOn": [
+        "build"
+      ]
+    }
+  }
+}

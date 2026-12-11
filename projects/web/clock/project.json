@@ -1,0 +1,26 @@
+{
+  "name": "clock",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:2"
+  ],
+  "implicitDependencies": [
+    "utils",
+    "units",
+    "errors",
+    "types"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs clock:typecheck 12"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs clock:lint 9"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs clock:test 11"
+    }
+  }
+}

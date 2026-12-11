@@ -1,0 +1,26 @@
+{
+  "name": "platform-theme",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:8"
+  ],
+  "implicitDependencies": [
+    "host-objects",
+    "plugin-contract",
+    "host-channel",
+    "host-machine"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs platform-theme:typecheck 12"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs platform-theme:lint 9"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs platform-theme:test 13"
+    }
+  }
+}

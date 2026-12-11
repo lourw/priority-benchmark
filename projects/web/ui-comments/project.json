@@ -1,0 +1,27 @@
+{
+  "name": "ui-comments",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:10"
+  ],
+  "implicitDependencies": [
+    "ui-grid",
+    "plugin-contract",
+    "host-channel",
+    "platform-design-system",
+    "network"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs ui-comments:typecheck 11"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs ui-comments:lint 7"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs ui-comments:test 9"
+    }
+  }
+}

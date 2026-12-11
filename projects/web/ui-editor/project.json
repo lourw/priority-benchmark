@@ -1,0 +1,30 @@
+{
+  "name": "ui-editor",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:9"
+  ],
+  "implicitDependencies": [
+    "platform-keybindings",
+    "plugin-contract",
+    "api-protocol",
+    "platform-design-system",
+    "runtime",
+    "platform-dnd",
+    "schema",
+    "platform-render"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs ui-editor:typecheck 4"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs ui-editor:lint 8"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs ui-editor:test 10"
+    }
+  }
+}

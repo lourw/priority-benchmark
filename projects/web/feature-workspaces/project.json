@@ -1,0 +1,30 @@
+{
+  "name": "feature-workspaces",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:15"
+  ],
+  "implicitDependencies": [
+    "feature-marketplace",
+    "plugin-contract",
+    "api-protocol",
+    "types",
+    "runtime",
+    "rpc",
+    "plugin-search",
+    "plugin-inbox"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs feature-workspaces:typecheck 18"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs feature-workspaces:lint 6"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs feature-workspaces:test 6"
+    }
+  }
+}

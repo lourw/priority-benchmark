@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      prioritize:
+        description: 'Prioritize typecheck and build tasks'
+        type: boolean
+        default: true
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  main:
+    env:
+      NX_CLOUD_VERBOSE_LOGGING: true
+      # Forwarded to workers via workers.with-env-vars in .nx/ci-config.yaml
+      NX_CLOUD_CONTINUOUS_ASSIGNMENT: true
+      NX_CLOUD_AUTO_TASK_PACKING: true
+      NX_CLOUD_AGENT_TASK_QUEUE: true
+      # Pushes and pull requests always prioritize; a manual run can turn it off.
+      NX_CLOUD_HIGH_PRIORITY_TASK_TARGETS: ${{ (github.event_name != 'workflow_dispatch' || inputs.prioritize) && 'typecheck,build' || '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          filter: tree:0
+          fetch-depth: 0
+
+      # Distribution is configured in .nx/ci-config.yaml
+      - run: npx nx-cloud start-workers
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: 'npm'
+
+      - run: npm ci
+
+      - run: npx nx run-many -t typecheck build lint test

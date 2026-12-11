@@ -1,0 +1,27 @@
+{
+  "name": "ui-conversation",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:10"
+  ],
+  "implicitDependencies": [
+    "ui-dock",
+    "api-protocol",
+    "types",
+    "runtime",
+    "ui-palette"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs ui-conversation:typecheck 14"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs ui-conversation:lint 10"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs ui-conversation:test 10"
+    }
+  }
+}

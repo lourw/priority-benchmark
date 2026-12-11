@@ -1,0 +1,27 @@
+{
+  "name": "ui-settings",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:10"
+  ],
+  "implicitDependencies": [
+    "ui-files",
+    "plugin-contract",
+    "types",
+    "runtime",
+    "api-contract"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs ui-settings:typecheck 19"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs ui-settings:lint 9"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs ui-settings:test 12"
+    }
+  }
+}

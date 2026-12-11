@@ -1,0 +1,29 @@
+{
+  "name": "plugin-mcp",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:12"
+  ],
+  "implicitDependencies": [
+    "plugin-memory",
+    "plugin-contract",
+    "platform-design-system",
+    "units",
+    "plugin-tasks",
+    "host-store",
+    "plugin-inbox"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs plugin-mcp:typecheck 7"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs plugin-mcp:lint 5"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs plugin-mcp:test 9"
+    }
+  }
+}

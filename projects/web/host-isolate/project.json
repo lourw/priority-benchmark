@@ -1,0 +1,31 @@
+{
+  "name": "host-isolate",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:7"
+  ],
+  "implicitDependencies": [
+    "host-server",
+    "plugin-contract",
+    "api-protocol",
+    "types",
+    "config",
+    "schema",
+    "wire",
+    "host-socket",
+    "network"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs host-isolate:typecheck 17"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs host-isolate:lint 10"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs host-isolate:test 14"
+    }
+  }
+}

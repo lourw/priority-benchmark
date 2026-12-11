@@ -1,0 +1,34 @@
+{
+  "name": "pkg-23",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:build",
+    "chain:23"
+  ],
+  "implicitDependencies": [
+    "pkg-22"
+  ],
+  "targets": {
+    "build": {
+      "command": "node tools/scripts/task.mjs pkg-23:build 18",
+      "dependsOn": [
+        {
+          "projects": [
+            "pkg-22"
+          ],
+          "target": "build"
+        }
+      ]
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs pkg-23:lint 11"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs pkg-23:test 8",
+      "dependsOn": [
+        "build"
+      ]
+    }
+  }
+}

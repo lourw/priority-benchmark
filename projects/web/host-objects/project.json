@@ -1,0 +1,31 @@
+{
+  "name": "host-objects",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:7"
+  ],
+  "implicitDependencies": [
+    "host-install",
+    "plugin-contract",
+    "api-protocol",
+    "types",
+    "host-channel",
+    "runtime",
+    "wire",
+    "telemetry",
+    "api-contract"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs host-objects:typecheck 7"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs host-objects:lint 6"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs host-objects:test 6"
+    }
+  }
+}

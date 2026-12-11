@@ -1,0 +1,28 @@
+{
+  "name": "platform-icons",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:8"
+  ],
+  "implicitDependencies": [
+    "host-stack",
+    "plugin-contract",
+    "types",
+    "runtime",
+    "host-objects",
+    "host-processes"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs platform-icons:typecheck 10"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs platform-icons:lint 12"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs platform-icons:test 14"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "host-install",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:6"
+  ],
+  "implicitDependencies": [
+    "runtime",
+    "plugin-contract",
+    "api-protocol",
+    "network",
+    "rpc"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs host-install:typecheck 9"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs host-install:lint 5"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs host-install:test 12"
+    }
+  }
+}

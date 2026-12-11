@@ -1,0 +1,30 @@
+{
+  "name": "app-web",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:17"
+  ],
+  "implicitDependencies": [
+    "feature-history",
+    "plugin-contract",
+    "api-protocol",
+    "host-channel",
+    "runtime",
+    "plugin-threads",
+    "plugin-evals",
+    "store"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs app-web:typecheck 28"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs app-web:lint 5"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs app-web:test 8"
+    }
+  }
+}

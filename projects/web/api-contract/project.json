@@ -1,0 +1,26 @@
+{
+  "name": "api-contract",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:3"
+  ],
+  "implicitDependencies": [
+    "ids",
+    "types",
+    "log",
+    "clock"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs api-contract:typecheck 11"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs api-contract:lint 7"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs api-contract:test 12"
+    }
+  }
+}

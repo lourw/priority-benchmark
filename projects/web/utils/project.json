@@ -1,0 +1,21 @@
+{
+  "name": "utils",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:1"
+  ],
+  "implicitDependencies": [],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs utils:typecheck 21"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs utils:lint 5"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs utils:test 14"
+    }
+  }
+}

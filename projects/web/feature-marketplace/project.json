@@ -1,0 +1,27 @@
+{
+  "name": "feature-marketplace",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:14"
+  ],
+  "implicitDependencies": [
+    "plugin-profile",
+    "plugin-contract",
+    "platform-design-system",
+    "runtime",
+    "host-machine"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs feature-marketplace:typecheck 19"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs feature-marketplace:lint 8"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs feature-marketplace:test 9"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "pkg-05",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:build",
+    "chain:5"
+  ],
+  "implicitDependencies": [
+    "pkg-04"
+  ],
+  "targets": {
+    "build": {
+      "command": "node tools/scripts/task.mjs pkg-05:build 16",
+      "dependsOn": [
+        {
+          "projects": [
+            "pkg-04"
+          ],
+          "target": "build"
+        }
+      ]
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs pkg-05:lint 5"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs pkg-05:test 11",
+      "dependsOn": [
+        "build"
+      ]
+    }
+  }
+}

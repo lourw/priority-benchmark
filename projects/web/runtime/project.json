@@ -1,0 +1,26 @@
+{
+  "name": "runtime",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:5",
+    "hub"
+  ],
+  "implicitDependencies": [
+    "api-protocol",
+    "rpc",
+    "auth"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs runtime:typecheck 25"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs runtime:lint 10"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs runtime:test 12"
+    }
+  }
+}

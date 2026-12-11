@@ -1,0 +1,37 @@
+{
+  "name": "feature-trajectory",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:15"
+  ],
+  "implicitDependencies": [
+    "feature-onboarding",
+    "plugin-contract",
+    "api-protocol",
+    "types",
+    "host-channel",
+    "host-objects",
+    "plugin-projects",
+    "store",
+    "plugin-threads",
+    "host-socket",
+    "ui-notifications",
+    "plugin-profile",
+    "plugin-terminal",
+    "platform-layout",
+    "plugin-mcp"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs feature-trajectory:typecheck 17"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs feature-trajectory:lint 12"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs feature-trajectory:test 6"
+    }
+  }
+}

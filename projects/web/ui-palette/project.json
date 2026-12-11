@@ -1,0 +1,26 @@
+{
+  "name": "ui-palette",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:9"
+  ],
+  "implicitDependencies": [
+    "platform-keybindings",
+    "types",
+    "clock",
+    "cache"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs ui-palette:typecheck 19"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs ui-palette:lint 7"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs ui-palette:test 11"
+    }
+  }
+}

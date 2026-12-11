@@ -1,0 +1,26 @@
+{
+  "name": "platform-keybindings",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:8"
+  ],
+  "implicitDependencies": [
+    "host-doctor",
+    "api-protocol",
+    "host-objects",
+    "events"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs platform-keybindings:typecheck 6"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs platform-keybindings:lint 7"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs platform-keybindings:test 8"
+    }
+  }
+}

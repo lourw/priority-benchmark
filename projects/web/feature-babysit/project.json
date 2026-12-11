@@ -1,0 +1,27 @@
+{
+  "name": "feature-babysit",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:web",
+    "level:16"
+  ],
+  "implicitDependencies": [
+    "feature-trajectory",
+    "plugin-contract",
+    "api-protocol",
+    "platform-design-system",
+    "host-isolate"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs feature-babysit:typecheck 26"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs feature-babysit:lint 7"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs feature-babysit:test 11"
+    }
+  }
+}

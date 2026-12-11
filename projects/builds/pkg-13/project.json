@@ -1,0 +1,34 @@
+{
+  "name": "pkg-13",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": [
+    "type:build",
+    "chain:13"
+  ],
+  "implicitDependencies": [
+    "pkg-12"
+  ],
+  "targets": {
+    "build": {
+      "command": "node tools/scripts/task.mjs pkg-13:build 16",
+      "dependsOn": [
+        {
+          "projects": [
+            "pkg-12"
+          ],
+          "target": "build"
+        }
+      ]
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs pkg-13:lint 12"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs pkg-13:test 10",
+      "dependsOn": [
+        "build"
+      ]
+    }
+  }
+}
