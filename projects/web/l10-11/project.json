@@ -1,0 +1,18 @@
+{
+  "name": "l10-11",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": ["level:10"],
+  "implicitDependencies": ["l09-02", "l02-02"],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs l10-11:typecheck 5"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs l10-11:lint 9"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs l10-11:test 17"
+    }
+  }
+}

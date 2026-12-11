@@ -1,0 +1,26 @@
+{
+  "name": "l24-04",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": ["level:24"],
+  "implicitDependencies": [
+    "l23-05",
+    "l01-02",
+    "l02-01",
+    "l02-02",
+    "l22-02",
+    "l22-05",
+    "l22-03"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs l24-04:typecheck 12"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs l24-04:lint 17"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs l24-04:test 26"
+    }
+  }
+}

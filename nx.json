@@ -1,5 +1,5 @@
 {
-  "bust": 3,
+  "bust": 8,
   "$schema": "./node_modules/nx/schemas/nx-schema.json",
   "namedInputs": {
     "default": ["{projectRoot}/**/*", "sharedGlobals"],
@@ -12,10 +12,6 @@
     "typecheck": {
       "cache": true,
       "dependsOn": ["^typecheck"],
-      "inputs": ["default", "^default"]
-    },
-    "build": {
-      "cache": true,
       "inputs": ["default", "^default"]
     },
     "lint": {

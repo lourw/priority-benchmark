@@ -1,0 +1,18 @@
+{
+  "name": "l07-04",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": ["level:7"],
+  "implicitDependencies": ["l06-04", "l01-03", "l02-01", "l02-02", "l02-03"],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs l07-04:typecheck 4"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs l07-04:lint 12"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs l07-04:test 21"
+    }
+  }
+}

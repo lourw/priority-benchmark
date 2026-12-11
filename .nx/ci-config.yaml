@@ -4,7 +4,6 @@ dte:
 lifecycle:
   stop-after:
     - typecheck
-    - build
     - lint
     - test
 
@@ -15,3 +14,4 @@ workers:
     - NX_CLOUD_AGENT_TASK_QUEUE
     - NX_CLOUD_HIGH_PRIORITY_TASK_TARGETS
     - NX_CLOUD_FORCE_ASSIGNMENT_RULE_EARLY_TERMINATION
+    - NX_CLOUD_VERBOSE_LOGGING

@@ -1,0 +1,26 @@
+{
+  "name": "l23-03",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": ["level:23"],
+  "implicitDependencies": [
+    "l22-03",
+    "l01-02",
+    "l02-01",
+    "l02-03",
+    "l20-08",
+    "l20-03",
+    "l22-05"
+  ],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs l23-03:typecheck 4"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs l23-03:lint 13"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs l23-03:test 28"
+    }
+  }
+}

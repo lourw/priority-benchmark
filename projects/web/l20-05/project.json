@@ -1,0 +1,18 @@
+{
+  "name": "l20-05",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "tags": ["level:20"],
+  "implicitDependencies": ["l19-05", "l01-01", "l01-02", "l16-03", "l18-04"],
+  "targets": {
+    "typecheck": {
+      "command": "node tools/scripts/task.mjs l20-05:typecheck 18"
+    },
+    "lint": {
+      "command": "node tools/scripts/task.mjs l20-05:lint 15"
+    },
+    "test": {
+      "command": "node tools/scripts/task.mjs l20-05:test 16"
+    }
+  }
+}
