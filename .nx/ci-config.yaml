@@ -1,5 +1,13 @@
 dte:
-  distribute-on: 4 linux-medium-js
+  distribute-on: 3 linux-medium-js, 1 linux-medium-typecheck
+  # Typechecks get one agent to themselves; lint and test use the other three.
+  assignment-rules:
+    - targets: [typecheck]
+      run-on:
+        - agent: linux-medium-typecheck
+    - targets: [lint, test]
+      run-on:
+        - agent: linux-medium-js
 
 lifecycle:
   stop-after:

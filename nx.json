@@ -1,5 +1,5 @@
 {
-  "bust": 14,
+  "bust": 15,
   "$schema": "./node_modules/nx/schemas/nx-schema.json",
   "namedInputs": {
     "default": ["{projectRoot}/**/*", "sharedGlobals"],
