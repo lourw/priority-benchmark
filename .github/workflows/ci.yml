@@ -27,7 +27,7 @@ jobs:
       # Agents end early by the assignment-rules check, with every agent in one pool.
       NX_CLOUD_FORCE_ASSIGNMENT_RULE_EARLY_TERMINATION: true
       # Pushes and pull requests always prioritize; a manual run can turn it off.
-      NX_CLOUD_HIGH_PRIORITY_TASK_TARGETS: ${{ (github.event_name != 'workflow_dispatch' || inputs.prioritize) && 'typecheck' || '' }}
+      NX_CLOUD_HIGH_PRIORITY_TASK_TARGETS: ''
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
