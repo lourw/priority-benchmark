@@ -24,6 +24,8 @@ jobs:
       NX_CLOUD_CONTINUOUS_ASSIGNMENT: true
       NX_CLOUD_AUTO_TASK_PACKING: true
       NX_CLOUD_AGENT_TASK_QUEUE: true
+      # Agents end early by the assignment-rules check, with every agent in one pool.
+      NX_CLOUD_FORCE_ASSIGNMENT_RULE_EARLY_TERMINATION: true
       # Pushes and pull requests always prioritize; a manual run can turn it off.
       NX_CLOUD_HIGH_PRIORITY_TASK_TARGETS: ${{ (github.event_name != 'workflow_dispatch' || inputs.prioritize) && 'typecheck,build' || '' }}
     runs-on: ubuntu-latest
