@@ -20,6 +20,8 @@ jobs:
   main:
     env:
       NX_CLOUD_VERBOSE_LOGGING: true
+      # Every task worker on an agent runs in one shared process.
+      NX_CLOUD_V4_SHARED_WORKER_PROCESS: true
       # Forwarded to workers via workers.with-env-vars in .nx/ci-config.yaml
       NX_CLOUD_CONTINUOUS_ASSIGNMENT: true
       NX_CLOUD_AUTO_TASK_PACKING: true
